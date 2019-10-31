@@ -1,9 +1,13 @@
 The game requires 4 clients to connect, and cannot be played with less, or if someone disconnects along the way.
 
 The order the clients connect dictates which role they will be filling, and which team they will be on:
+
 1st connected = instructor on the red team
+
 2nd connected = guesser on the red team
+
 3rd connected = instructor on the blue team
+
 4th connected = guesser on the blue team
 
 when it is your turn, the client will load a viisual UI display, showing you your role, team, current hint word, current allowed guesses, a submit button, and the 25 word cards. Once your turn is over and you have given your input, the UI will close down, and reload with updated information on your next turn.
