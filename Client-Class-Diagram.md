@@ -1,0 +1,1 @@
+![](![miniproject_client classDiagram](https://user-images.githubusercontent.com/43111320/67939049-0741cc00-fbd1-11e9-9717-7f983b0368d7.jpg))
